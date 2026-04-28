@@ -3,7 +3,7 @@
 ## 📌 Description
 TontiPredict est une application web développée avec Streamlit permettant de collecter, analyser et prédire les comportements des membres d'une tontine (épargne communautaire).
 
-Ce projet s'inscrit dans le cadre du cours INF232 - Analyse de donnéeA.
+Ce projet s'inscrit dans le cadre du cours INF232 - Analyse de donnée.
 
 ##  Objectifs
 - Collecter les données des membres
